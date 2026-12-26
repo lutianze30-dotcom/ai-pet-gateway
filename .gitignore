@@ -1,0 +1,12 @@
+.env
+voice_cache/
+__pycache__/
+*.pyc
+*.log
+*.pid
+last_*.txt
+peek_until.txt
+rem_quotes.json
+pet_config.json
+.DS_Store
+Thumbs.db
