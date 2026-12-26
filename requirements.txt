@@ -1,0 +1,3 @@
+# 核心 HTTP 服务与 ExAPI 通信均为 Python 标准库，零外部依赖
+# 可选：免费离线回退 TTS 引擎
+edge-tts>=6.1.0
